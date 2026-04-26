@@ -39,6 +39,9 @@ O sistema constrói a rota iterativamente utilizando uma:
 
 ---
 
+##  LINK do video
+https://youtu.be/s8Bc2dHobzM
+
 ## 💻 Tecnologias Utilizadas
 
 - **Java (OpenJDK 24)**  
